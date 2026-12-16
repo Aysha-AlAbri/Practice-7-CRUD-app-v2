@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+form,
+#posts li {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 14px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px 16px;
+  font: inherit;
+  color: white;
+  background: #1d4ed8;
+  border: 1px solid #1d4ed8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.secondary {
+  color: #1d4ed8;
+  background: white;
+}
+
+button.danger {
+  color: #b91c1c;
+  background: white;
+  border-color: #b91c1c;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 24px 0 12px;
+}
+
+#posts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#posts li {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+#posts h3 {
+  margin: 0 0 8px;
+}
+
+#posts p {
+  margin: 0 0 8px;
+  white-space: pre-wrap;
+}
+
+#posts small {
+  color: #4b5563;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+h1 small {
+  font-size: 16px;
+  color: #1d4ed8;
+}
+
+.hint {
+  display: block;
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px 16px;
+  margin-bottom: 8px;
+}
+
+.field {
+  flex: 1 1 160px;
+}
+
+.toolbar label {
+  margin: 0 0 4px;
+}
+
+.toolbar .check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+}
+
+.toolbar .check input {
+  width: auto;
+}
+
+#count {
+  margin: 0 0 12px;
+}
+
+.edited {
+  color: #92400e;
+}
